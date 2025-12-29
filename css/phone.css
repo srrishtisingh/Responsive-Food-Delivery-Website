@@ -1,0 +1,28 @@
+#navbar {
+    flex-direction: column;
+}
+
+#navbar ul {
+    flex-direction: column;
+}
+
+#home {
+    height: 370px;
+}
+
+.h-primary {
+    font-size: 26px;
+}
+
+.services-container {
+    flex-direction: column;
+}
+
+.box {
+    margin: 15px 0;
+}
+
+.btn {
+    font-size: 1.2rem;
+    padding: 4px 8px;
+}
